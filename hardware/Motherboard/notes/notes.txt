@@ -1,0 +1,27 @@
+noise cacleation 
+* Dynamic fault signal for different jet heaters and voltages.
+# special sockets for ac input 
+switch to mohiti thermostat on device failiure or power outage.
+whatchdog implementation
+
+socket to jetheater shall have round trip connection test wires
+also shall monitor jet heater operating signal 
+to verify jet heater is following orders.
+
+
+new device 
+alarm center
+with alarm code segment
+
+
+
+
+
+
+#################################fix################################
+
+fixfootprints
+fix namings.
+create simple 2*5 header for programming stm
+print in paper to  check footprint
+check pin numbering between shcematic and pcb for created models.

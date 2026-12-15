@@ -1,0 +1,73 @@
+#postpone for now
+adc1 → 36  # ADC1 channel 0
+
+
+
+
+
+
+
+#implementation list 
+ok generate alarm buzzer
+
+
+implement reset alarm(press) or reboot system(hold) button and push to server as a log 
+push to server
+server heartbeat check
+
+----shall be implemented inside the exception
+fault control
+    print fault code to lcd 
+    and switch to thermostat
+    send log
+
+
+
+error handling.in case of error for example:
+        make all code as functions and a simple loop which inside a try except calls the functions to mitigate system crash 
+crash handeling.
+poweroutage log.
+memory to save logs in case server goes down.
+wifi reconnect 
+enable OTA
+
+
+
+
+
+
+
+
+
+make this and imp
+###############################
+jet=output_pins["out1"]
+jet_active_led=output_pins["out9"]
+network_active_led=output_pins["out7"]
+fault_led=output_pins["out5"]
+siren=output_pins["out4"]
+################################
+only dependent on the pindescription 
+
+
+
+
+
+control logic:
+    led signals:
+    red:fault 
+    blue:server heartbeat
+    green:unit heartbeat
+    yellow:jet active led
+    purple:blink on recive authenticated connection
+
+
+
+
+
+
+
+redundancy and fault protection mcu
+candid
+STMicroelectronics STM32L0 series
+.with redundant psu.
