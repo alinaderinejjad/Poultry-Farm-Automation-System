@@ -1,0 +1,24 @@
+# Illustrative reconstruction, not the original farm deployment configuration.
+# Assumes a generic classic ESP32 development board; adjust for actual hardware.
+esphome:
+  name: poultry-house-proxy
+
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+logger:
+
+api:
+  encryption:
+    key: !secret proxy_api_key
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+
+esp32_ble_tracker:
+
+bluetooth_proxy:
+  active: false
